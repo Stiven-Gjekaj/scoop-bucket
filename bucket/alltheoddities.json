@@ -1,17 +1,17 @@
 {
-    "version": "2026.11.1",
+    "version": "2026.12.0",
     "description": "Niche fixes in one command, odd, for Windows, macOS and Linux",
     "homepage": "https://github.com/Stiven-Gjekaj/AllTheOddities",
     "license": "MIT",
     "notes": "Scoop updates odd. Use scoop update alltheoddities, and not odd update. Some oddities need a shell that runs as Administrator.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.11.1/odd-x86_64-pc-windows-msvc.exe#/odd.exe",
-            "hash": "4ed8a3836ca46130b2d0bcc0c34420a8f3645a5f20549b5b2c9bdd174595d976"
+            "url": "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.12.0/odd-x86_64-pc-windows-msvc.exe#/odd.exe",
+            "hash": "facddc0b4f07ba4ce64591afa70d3afb00509c04e10e35359020f5b03a2ed98f"
         },
         "arm64": {
-            "url": "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.11.1/odd-aarch64-pc-windows-msvc.exe#/odd.exe",
-            "hash": "d1b8cb1004c28be7125f6841209e3c34421cb33bd9e786e809c8473949a68232"
+            "url": "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.12.0/odd-aarch64-pc-windows-msvc.exe#/odd.exe",
+            "hash": "423669fcb8279d8da27c119265786804348b4573c176164ed7bdb833f528b476"
         }
     },
     "bin": "odd.exe",
