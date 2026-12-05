@@ -1,4 +1,4 @@
-# The Scoop bucket of Burnout, HotDogStand, AllTheTools, AllTheOddities and OnyxDiskInfo
+# The Scoop bucket of Burnout, HotDogStand, AllTheTools, AllTheOddities, OnyxDiskInfo and IOloom
 
 [Burnout](https://github.com/Stiven-Gjekaj/burnout) writes a bootable USB
 drive from the command line. The commands are the same on Windows, on macOS
@@ -86,3 +86,18 @@ to this bucket.
 
 Report a problem in the
 [issues of Burnout](https://github.com/Stiven-Gjekaj/burnout/issues).
+
+## IOloom
+
+[IOloom](https://github.com/Stiven-Gjekaj/IOloom) is a PLC editor and
+simulator for courses, with electrical schematics.
+
+    scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket
+    scoop install stiven-gjekaj/ioloom
+
+The manifest runs the Windows installer of the release with no question, for
+x86_64 and for arm64, and puts IOloom in the Start menu. Scoop checks the
+download against its SHA-256. No paid certificate signs the installer, so
+Windows SmartScreen can ask before IOloom opens. `scripts/packaging/manifests.js`
+in the IOloom repository writes `bucket/ioloom.json` from the `SHA256SUMS` of
+each release.
