@@ -1,17 +1,17 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "PLC editor and simulator for courses, with electrical schematics",
     "homepage": "https://github.com/Stiven-Gjekaj/IOloom",
     "license": "GPL-3.0-only",
     "notes": "No paid certificate signed IOloom, so Windows SmartScreen can ask before it opens the app.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Stiven-Gjekaj/IOloom/releases/download/v1.1.0/IOloom_1.1.0.exe",
-            "hash": "c9820790fdde59fbb11aa0929b558095df591e276fc7e94585dcf7ae6b937205"
+            "url": "https://github.com/Stiven-Gjekaj/IOloom/releases/download/v1.2.0/IOloom_1.2.0.exe",
+            "hash": "cf2ca02ee4627967d0bc54cc5acebbdf0cc7bff1c844d7be90c61d8e6a4a6fd1"
         },
         "arm64": {
-            "url": "https://github.com/Stiven-Gjekaj/IOloom/releases/download/v1.1.0/IOloom_1.1.0-ARM64.exe",
-            "hash": "83e0a51e477a7b7a57f5d5840aa1557b5bee68f1a40e3cf50bcad2493d1d3bb5"
+            "url": "https://github.com/Stiven-Gjekaj/IOloom/releases/download/v1.2.0/IOloom_1.2.0-ARM64.exe",
+            "hash": "6aba34bfd604844cc75d8e575da04e08d05d7faee0ce7f4fcc8527448f676793"
         }
     },
     "installer": {
