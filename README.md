@@ -1,4 +1,4 @@
-# The Scoop bucket of Burnout, HotDogStand, AllTheTools, AllTheOddities, OnyxDiskInfo and IOloom
+# The Scoop bucket of Burnout, HotDogStand, AllTheTools, AllTheOddities, OnyxDiskInfo, IOloom and Verdikt
 
 [Burnout](https://github.com/Stiven-Gjekaj/burnout) writes a bootable USB
 drive from the command line. The commands are the same on Windows, on macOS
