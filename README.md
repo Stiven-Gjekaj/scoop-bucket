@@ -101,3 +101,17 @@ download against its SHA-256. No paid certificate signs the installer, so
 Windows SmartScreen can ask before IOloom opens. `scripts/packaging/manifests.js`
 in the IOloom repository writes `bucket/ioloom.json` from the `SHA256SUMS` of
 each release.
+
+## Verdikt
+
+[Verdikt](https://github.com/Stiven-Gjekaj/Verdikt) finds the files that your
+game mods overwrite, before you start the game. It reads zip, 7z, BSA and BA2
+archives and mod folders.
+
+    scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket
+    scoop install stiven-gjekaj/verdikt
+
+The manifest installs the Windows binary of the release, for x86_64 and for
+arm64. Scoop checks the download against its SHA-256.
+`scripts/scoop-manifest.sh` in the Verdikt repository writes
+`bucket/verdikt.json` from the `SHA256SUMS` of each release.
