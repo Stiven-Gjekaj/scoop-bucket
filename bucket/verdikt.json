@@ -1,0 +1,32 @@
+{
+    "version": "1.0.0",
+    "description": "Find file conflicts between game mods before you load them",
+    "homepage": "https://github.com/Stiven-Gjekaj/Verdikt",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Stiven-Gjekaj/Verdikt/releases/download/v1.0.0/verdikt-windows-x64.zip",
+            "hash": "418cb2a51a7a30465b14ede2f5a48ac73cbc3934d39ddd7af72d983489c145d1",
+            "extract_dir": "verdikt-windows-x64"
+        },
+        "arm64": {
+            "url": "https://github.com/Stiven-Gjekaj/Verdikt/releases/download/v1.0.0/verdikt-windows-arm64.zip",
+            "hash": "a0d1db605df3cdbe46b4b4611f68c536b421fa5cf30baab8e303fcfbb9f46029",
+            "extract_dir": "verdikt-windows-arm64"
+        }
+    },
+    "bin": "verdikt.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Stiven-Gjekaj/Verdikt/releases/download/v$version/verdikt-windows-x64.zip",
+                "extract_dir": "verdikt-windows-x64"
+            },
+            "arm64": {
+                "url": "https://github.com/Stiven-Gjekaj/Verdikt/releases/download/v$version/verdikt-windows-arm64.zip",
+                "extract_dir": "verdikt-windows-arm64"
+            }
+        }
+    }
+}
