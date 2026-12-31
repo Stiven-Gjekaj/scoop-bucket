@@ -1,29 +1,29 @@
 # The Scoop bucket of Burnout, HotDogStand, AllTheTools, AllTheOddities, OnyxDiskInfo, IOloom and Verdikt
 
-[Burnout](https://github.com/Stiven-Gjekaj/burnout) writes a bootable USB
+[Burnout](https://github.com/ZeroWarnings/burnout) writes a bootable USB
 drive from the command line. The commands are the same on Windows, on macOS
 and on Linux.
 
 ## Install
 
-    scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket
-    scoop install stiven-gjekaj/burnout
+    scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket
+    scoop install zerowarnings/burnout
 
 The manifest installs the Windows binary of the release, for x86_64 and for
 arm64. Scoop checks each download against its SHA-256. Burnout writes a drive
 only from a shell that runs as Administrator.
 
 Burnout erases the drive that you give it, and nothing undoes that. Read
-[TERMS.md](https://github.com/Stiven-Gjekaj/burnout/blob/main/TERMS.md)
+[TERMS.md](https://github.com/ZeroWarnings/burnout/blob/main/TERMS.md)
 before you run it.
 
 ## HotDogStand
 
-[HotDogStand](https://github.com/Stiven-Gjekaj/HotDogStand) is a ticket
+[HotDogStand](https://github.com/ZeroWarnings/HotDogStand) is a ticket
 manager on your own computer, with the look of Windows 7.
 
-    scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket
-    scoop install stiven-gjekaj/hotdogstand
+    scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket
+    scoop install zerowarnings/hotdogstand
 
 The manifest installs the Windows package of the release, for x86_64, and
 puts HotDogStand in the Start menu. Scoop checks the download against its
@@ -32,12 +32,12 @@ SHA-256. `scripts/scoop-manifest.sh` in the HotDogStand repository writes
 
 ## AllTheTools
 
-[AllTheTools](https://github.com/Stiven-Gjekaj/AllTheTools) is one command,
+[AllTheTools](https://github.com/ZeroWarnings/AllTheTools) is one command,
 `att`, with twenty tools that one system has and the other two do not, such
 as lsusb, f3probe and caffeinate.
 
-    scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket
-    scoop install stiven-gjekaj/allthetools
+    scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket
+    scoop install zerowarnings/allthetools
 
 The manifest installs the Windows binary of the release, for x86_64 and for
 arm64. Scoop checks the download against its SHA-256. `att probe` and
@@ -47,13 +47,13 @@ arm64. Scoop checks the download against its SHA-256. `att probe` and
 
 ## AllTheOddities
 
-[AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities) is one
+[AllTheOddities](https://github.com/ZeroWarnings/AllTheOddities) is one
 command, `odd`, with niche fixes that helped once, such as the SSH setup of a
 new computer, a trusted HTTPS certificate for localhost, and the password of
 the Wi-Fi network.
 
-    scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket
-    scoop install stiven-gjekaj/alltheoddities
+    scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket
+    scoop install zerowarnings/alltheoddities
 
 The manifest installs the Windows binary of the release, for x86_64 and for
 arm64. Scoop checks the download against its SHA-256. Some oddities need a
@@ -63,12 +63,12 @@ AllTheOddities repository writes `bucket/alltheoddities.json` from the
 
 ## OnyxDiskInfo
 
-[OnyxDiskInfo](https://github.com/Stiven-Gjekaj/OnyxDiskInfo) reads the
+[OnyxDiskInfo](https://github.com/ZeroWarnings/OnyxDiskInfo) reads the
 health of every disk, and tests, formats and erases it. The command line is
 `onyx`, and the app is in the style of CrystalDiskInfo.
 
-    scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket
-    scoop install stiven-gjekaj/onyxdiskinfo
+    scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket
+    scoop install zerowarnings/onyxdiskinfo
 
 The manifest installs the Windows package of the release, for x86_64 and for
 arm64: `onyx` goes on the PATH, and OnyxDiskInfo goes in the Start menu.
@@ -85,15 +85,15 @@ script, and not the manifest. A person writes each commit here. No bot pushes
 to this bucket.
 
 Report a problem in the
-[issues of Burnout](https://github.com/Stiven-Gjekaj/burnout/issues).
+[issues of Burnout](https://github.com/ZeroWarnings/burnout/issues).
 
 ## IOloom
 
-[IOloom](https://github.com/Stiven-Gjekaj/IOloom) is a PLC editor and
+[IOloom](https://github.com/ZeroWarnings/IOloom) is a PLC editor and
 simulator for courses, with electrical schematics.
 
-    scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket
-    scoop install stiven-gjekaj/ioloom
+    scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket
+    scoop install zerowarnings/ioloom
 
 The manifest runs the Windows installer of the release with no question, for
 x86_64 and for arm64, and puts IOloom in the Start menu. Scoop checks the
@@ -104,12 +104,12 @@ each release.
 
 ## Verdikt
 
-[Verdikt](https://github.com/Stiven-Gjekaj/Verdikt) finds the files that your
+[Verdikt](https://github.com/ZeroWarnings/Verdikt) finds the files that your
 game mods overwrite, before you start the game. It reads zip, 7z, BSA and BA2
 archives and mod folders.
 
-    scoop bucket add stiven-gjekaj https://github.com/Stiven-Gjekaj/scoop-bucket
-    scoop install stiven-gjekaj/verdikt
+    scoop bucket add zerowarnings https://github.com/ZeroWarnings/scoop-bucket
+    scoop install zerowarnings/verdikt
 
 The manifest installs the Windows binary of the release, for x86_64 and for
 arm64. Scoop checks the download against its SHA-256.
