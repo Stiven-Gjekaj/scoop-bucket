@@ -13,6 +13,10 @@ The manifest installs the Windows binary of the release, for x86_64 and for
 arm64. Scoop checks each download against its SHA-256. Burnout writes a drive
 only from a shell that runs as Administrator.
 
+If you added this bucket with the name `stiven-gjekaj`, you do not need to do
+anything. The old address of the bucket leads to the new one, and your
+commands keep the old name.
+
 Burnout erases the drive that you give it, and nothing undoes that. Read
 [TERMS.md](https://github.com/ZeroWarnings/burnout/blob/main/TERMS.md)
 before you run it.
