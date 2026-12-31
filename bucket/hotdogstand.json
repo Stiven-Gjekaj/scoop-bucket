@@ -1,12 +1,12 @@
 {
     "version": "1.0.0",
     "description": "A ticket manager on your own computer, with the look of Windows 7",
-    "homepage": "https://github.com/Stiven-Gjekaj/HotDogStand",
+    "homepage": "https://github.com/ZeroWarnings/HotDogStand",
     "license": "GPL-3.0-or-later",
     "notes": "HotDogStand keeps your tickets in %APPDATA%\\HotDogStand\\workspace.db. An uninstall does not remove them.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Stiven-Gjekaj/HotDogStand/releases/download/v1.0.0/HotDogStand-windows-x86_64.zip",
+            "url": "https://github.com/ZeroWarnings/HotDogStand/releases/download/v1.0.0/HotDogStand-windows-x86_64.zip",
             "hash": "4f9e40fcfb602549d6bb51248a52363fd4d79f40046951f7221f7edc506db310"
         }
     },
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Stiven-Gjekaj/HotDogStand/releases/download/v$version/HotDogStand-windows-x86_64.zip"
+                "url": "https://github.com/ZeroWarnings/HotDogStand/releases/download/v$version/HotDogStand-windows-x86_64.zip"
             }
         }
     }

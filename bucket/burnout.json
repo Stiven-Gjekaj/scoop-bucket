@@ -1,16 +1,16 @@
 {
     "version": "3.4.2",
     "description": "Writes a bootable USB drive from an ISO or a disk image",
-    "homepage": "https://github.com/Stiven-Gjekaj/burnout",
+    "homepage": "https://github.com/ZeroWarnings/burnout",
     "license": "GPL-3.0-or-later",
     "notes": "Burnout writes a drive only from a shell that runs as Administrator.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Stiven-Gjekaj/burnout/releases/download/v3.4.2/burnout-3.4.2-x86_64-pc-windows-msvc.exe#/burnout.exe",
+            "url": "https://github.com/ZeroWarnings/burnout/releases/download/v3.4.2/burnout-3.4.2-x86_64-pc-windows-msvc.exe#/burnout.exe",
             "hash": "6361c381e68d3c00a088ff55781d3392bde3f288fe4ed820f4c50c4fa1f80975"
         },
         "arm64": {
-            "url": "https://github.com/Stiven-Gjekaj/burnout/releases/download/v3.4.2/burnout-3.4.2-aarch64-pc-windows-msvc.exe#/burnout.exe",
+            "url": "https://github.com/ZeroWarnings/burnout/releases/download/v3.4.2/burnout-3.4.2-aarch64-pc-windows-msvc.exe#/burnout.exe",
             "hash": "bbd82f18a03c502a1a8305cb61b196eeeb88f090ca9f680ef117add86b4674b5"
         }
     },
@@ -19,10 +19,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Stiven-Gjekaj/burnout/releases/download/v$version/burnout-$version-x86_64-pc-windows-msvc.exe#/burnout.exe"
+                "url": "https://github.com/ZeroWarnings/burnout/releases/download/v$version/burnout-$version-x86_64-pc-windows-msvc.exe#/burnout.exe"
             },
             "arm64": {
-                "url": "https://github.com/Stiven-Gjekaj/burnout/releases/download/v$version/burnout-$version-aarch64-pc-windows-msvc.exe#/burnout.exe"
+                "url": "https://github.com/ZeroWarnings/burnout/releases/download/v$version/burnout-$version-aarch64-pc-windows-msvc.exe#/burnout.exe"
             }
         }
     }

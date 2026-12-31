@@ -1,16 +1,16 @@
 {
     "version": "1.1.0",
     "description": "The same small tools on Windows, on macOS and on Linux, in one binary",
-    "homepage": "https://github.com/Stiven-Gjekaj/AllTheTools",
+    "homepage": "https://github.com/ZeroWarnings/AllTheTools",
     "license": "GPL-3.0-or-later",
     "notes": "att link makes the familiar names, such as lsusb and f3probe, run att. att probe and att surface need a shell that runs as Administrator.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Stiven-Gjekaj/AllTheTools/releases/download/v1.1.0/att-1.1.0-x86_64-pc-windows-msvc.exe#/att.exe",
+            "url": "https://github.com/ZeroWarnings/AllTheTools/releases/download/v1.1.0/att-1.1.0-x86_64-pc-windows-msvc.exe#/att.exe",
             "hash": "2e5aa862924f42fce0f9423f72243a96bb7770cf52da660a9115e32b2867339f"
         },
         "arm64": {
-            "url": "https://github.com/Stiven-Gjekaj/AllTheTools/releases/download/v1.1.0/att-1.1.0-aarch64-pc-windows-msvc.exe#/att.exe",
+            "url": "https://github.com/ZeroWarnings/AllTheTools/releases/download/v1.1.0/att-1.1.0-aarch64-pc-windows-msvc.exe#/att.exe",
             "hash": "d680f65ab8d5930fe500b5d4cbd7bf782e0fc9121121e38b2d2d6d2c61b94994"
         }
     },
@@ -19,10 +19,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Stiven-Gjekaj/AllTheTools/releases/download/v$version/att-$version-x86_64-pc-windows-msvc.exe#/att.exe"
+                "url": "https://github.com/ZeroWarnings/AllTheTools/releases/download/v$version/att-$version-x86_64-pc-windows-msvc.exe#/att.exe"
             },
             "arm64": {
-                "url": "https://github.com/Stiven-Gjekaj/AllTheTools/releases/download/v$version/att-$version-aarch64-pc-windows-msvc.exe#/att.exe"
+                "url": "https://github.com/ZeroWarnings/AllTheTools/releases/download/v$version/att-$version-aarch64-pc-windows-msvc.exe#/att.exe"
             }
         }
     }
